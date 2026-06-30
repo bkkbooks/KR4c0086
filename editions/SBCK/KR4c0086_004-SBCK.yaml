@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4c0086/SBCK/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4c0086_SBCK_004-1a}
+metadata:
+  title: 碧雲集
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-09-11 08:38:02.595121'
+  source:
+    repository: kanripo
+    path: KR4c0086/KR4c0086_004.txt
+hash: sha256:da87dc6e05740e51edcd8330f912b2589adcdbbf2df78d87901f67f0e80a4d48
