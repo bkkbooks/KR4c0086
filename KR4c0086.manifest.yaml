@@ -26,10 +26,10 @@ assets:
   - {seq: 3, filename: KR4c0086_003.yaml, hash: 'sha256:863afdca11cbd7dc6dbc9c122df6f27f8c2683bf2571fb53fd2542b0309db8a6'}
   - {seq: 4, filename: KR4c0086_004.yaml, hash: 'sha256:107c8f516d7dd73df3b73d568529c22a8c37bdb37adf12bf0322635f33daad1a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4c0086_000.markers.yaml, hash: 'sha256:014a293a6c3784d4a420bd8311829157d21a3374959ced8a35b876eaf1a3b303'}
-  - {seq: 1, role: markers, filename: assets/KR4c0086_001.markers.yaml, hash: 'sha256:8cc7dde33747c5e58dd0313694fdc6c671679efbfbd75fd14f5ff46b02df0299'}
-  - {seq: 2, role: markers, filename: assets/KR4c0086_002.markers.yaml, hash: 'sha256:9819a57242ee137575eb50d8fef4a01bdc7c5ef488a44402b7ea4db9b7f9c829'}
-  - {seq: 3, role: markers, filename: assets/KR4c0086_003.markers.yaml, hash: 'sha256:d303681937fe9094dae32e3b249a45659a9f9c98dd59c8c5ebb4ad395273dfdb'}
+  - {seq: 0, role: markers, filename: assets/KR4c0086_000.markers.yaml, hash: 'sha256:f2dba061c3ae4a07056b58455245e21177794082f699efa8b8327f8ca6d3d9a3'}
+  - {seq: 1, role: markers, filename: assets/KR4c0086_001.markers.yaml, hash: 'sha256:37d04992a18236fe5a5d4dee175d6337fd40bab82060577b082756e0714e61db'}
+  - {seq: 2, role: markers, filename: assets/KR4c0086_002.markers.yaml, hash: 'sha256:6a5e3f45b8ef71316fce1a3cc34eae9364ad9e5615fab2aa5b0b219c808fbdc5'}
+  - {seq: 3, role: markers, filename: assets/KR4c0086_003.markers.yaml, hash: 'sha256:7c23bb029942a90cac2b43403d64849bf9a9f5cdb01c5bcd1b56a38b9b420555'}
   - {seq: 4, role: markers, filename: assets/KR4c0086_004.markers.yaml, hash: 'sha256:717ac35657d2eb534f826e29cba5cff8a4d3ca33d524dc4ebc4df6bbd6c42fef'}
 table_of_contents:
 - ref:
@@ -82,7 +82,7 @@ table_of_contents:
   label: juan 004
   type: section
   level: 1
-hash: sha256:dd48cebdb7d5fb91c7e67b155ffb1abb328dc6901b5188f8c3493e24ffae5002
+hash: sha256:5200721c0db1c12de77981c057763bff023a49cb8ef73bec78f27643a049adaf
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
